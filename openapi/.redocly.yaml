@@ -1,0 +1,12 @@
+lint:
+  extends:
+    - recommended
+  rules:
+    # This spec intentionally includes many schemas to document Models;
+    # they're linked from docs sections but not always referenced by operations.
+    no-unused-components: off
+    # Enforce strong operation hygiene
+    operation-operationId: error
+    operation-summary: warn
+    operation-tags: error
+    path-parameters-defined: error

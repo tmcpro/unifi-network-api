@@ -1,0 +1,27 @@
+# Generated code
+gen/
+generated/
+
+# Build artifacts
+build/
+dist/
+
+# Dependencies
+node_modules/
+vendor/
+
+# Logs
+*.log
+
+# Environment variables
+.env
+
+# OS-specific
+.DS_Store
+
+# AI tool generated files
+AGENTS.md
+.claude/
+.copilot/
+.gemini/
+*.prompt
